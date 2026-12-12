@@ -21,6 +21,7 @@ This hub is the central human-readable index for the CSE-related knowledge web, 
 | Question | Entry point |
 | --- | --- |
 | What is RxJS as a computation model? | [RxJS from First Principles](https://github.com/hansschenker/rxjs-from-first-principles) |
+| How do we complete the conceptual foundations of CSE? | [RxJS Conceptual Foundations](https://github.com/hansschenker/rxjs-cf) · [ADR-011](https://github.com/hansschenker/rxjs-cse-plan#adr-011--completion-of-the-conceptual-foundations) |
 | What is our common reactive vocabulary? | [RxJS Vocabulary](https://github.com/hansschenker/rxjs-vocabulary) |
 | How do we specify behavior? | [ROB-SN](https://github.com/hansschenker/rob-sn) |
 | How do we represent and retrieve operator knowledge? | [OPS](https://github.com/hansschenker/rxjs-ops) · [Semantic Topology](https://github.com/hansschenker/rxjs-semantic-topology) · [RAG](https://github.com/hansschenker/rxjs-rag) |
@@ -30,7 +31,7 @@ This hub is the central human-readable index for the CSE-related knowledge web, 
 
 ## Repository index
 
-Initial curated inventory: **37 repositories**, grouped by knowledge responsibility. Repository existence was checked on 2026-12-11. This is not an exhaustive inventory of every personal GitHub repository, a dependency manifest, or a claim that each project is implemented and integrated.
+Curated inventory: **38 repositories**, grouped by knowledge responsibility. The initial 37 were checked on 2026-12-11; rxjs-cf was added and its existence checked on 2026-12-12. This is not an exhaustive inventory of every personal GitHub repository, a dependency manifest, or a claim that each project is implemented and integrated.
 
 ### 1. Foundations and research
 
@@ -38,6 +39,7 @@ Initial curated inventory: **37 repositories**, grouped by knowledge responsibil
 | --- | --- |
 | [rxjs-inspired](https://github.com/hansschenker/rxjs-inspired) | Historical and intellectual foundations of Rx and RxJS. |
 | [rxjs-from-first-principles](https://github.com/hansschenker/rxjs-from-first-principles) | The Reactive Computation Model and its first-principles teaching framework. |
+| [rxjs-cf](https://github.com/hansschenker/rxjs-cf) | Conceptual Foundations (CF-01–CF-06): causality, consistency, composition algebra, global semantics, feedback, equivalence and correctness for CSE. |
 | [rxjs-insights](https://github.com/hansschenker/rxjs-insights) | Consolidated conceptual insights from research and AI conversations. |
 | [rxjs-knowledge](https://github.com/hansschenker/rxjs-knowledge) | Grouped historical RxJS notes and reference material. |
 
