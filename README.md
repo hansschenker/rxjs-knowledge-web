@@ -26,12 +26,13 @@ This hub is the central human-readable index for the CSE-related knowledge web, 
 | How do we specify behavior? | [ROB-SN](https://github.com/hansschenker/rob-sn) |
 | How do we represent and retrieve operator knowledge? | [OPS](https://github.com/hansschenker/rxjs-ops) · [Semantic Topology](https://github.com/hansschenker/rxjs-semantic-topology) · [RAG](https://github.com/hansschenker/rxjs-rag) |
 | How do we express business intention? | [RIL](https://github.com/hansschenker/rxjs-ril) · [RIM](https://github.com/hansschenker/rxjs-rim) |
+| How do we constrain an LLM's reactive interpretation? | [Structured Output](https://github.com/hansschenker/rxjs-structured-output) |
 | How do we construct a reactive workflow? | [CSE](https://github.com/hansschenker/rxjs-cse) · [CSE Plan](https://github.com/hansschenker/rxjs-cse-plan) |
 | How do we observe the executed workflow? | [DIM](https://github.com/hansschenker/rxjs-dim) · [Inspector](https://github.com/hansschenker/rxjs-inspector) |
 
 ## Repository index
 
-Curated inventory: **38 repositories**, grouped by knowledge responsibility. The initial 37 were checked on 2026-12-11; rxjs-cf was added and its existence checked on 2026-12-12. This is not an exhaustive inventory of every personal GitHub repository, a dependency manifest, or a claim that each project is implemented and integrated.
+Curated inventory: **39 repositories**, grouped by knowledge responsibility. The initial 37 were checked on 2026-12-11; rxjs-cf was added and its existence checked on 2026-12-12; rxjs-structured-output was added and its existence checked on 2026-12-13. This is not an exhaustive inventory of every personal GitHub repository, a dependency manifest, or a claim that each project is implemented and integrated.
 
 ### 1. Foundations and research
 
@@ -89,6 +90,7 @@ Curated inventory: **38 repositories**, grouped by knowledge responsibility. The
 | [rxjs-behavioral-language](https://github.com/hansschenker/rxjs-behavioral-language) | Controlled Reactive Gherkin and behavioral language research. |
 | [rxjs-ril](https://github.com/hansschenker/rxjs-ril) | Reactive Intention Language: structured expression of business intention. |
 | [rxjs-rim](https://github.com/hansschenker/rxjs-rim) | Reactive Intention Model: representation of the intended reactive behavior. |
+| [rxjs-structured-output](https://github.com/hansschenker/rxjs-structured-output) | Schema-constrained LLM interpretation, candidate diagnostics and provider-independent adapters for reactive intention; SO-xx research. |
 | [rxjs-semantic-grammar](https://github.com/hansschenker/rxjs-semantic-grammar) | Earlier semantic grammar research; refer to RIL and the CSE plan for the current Embedded DSL direction. |
 
 ### 7. Construction Engine
