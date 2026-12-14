@@ -23,6 +23,7 @@ This hub is the central human-readable index for the CSE-related knowledge web, 
 | What is RxJS as a computation model? | [RxJS from First Principles](https://github.com/hansschenker/rxjs-from-first-principles) |
 | How do we complete the conceptual foundations of CSE? | [RxJS Conceptual Foundations](https://github.com/hansschenker/rxjs-cf) · [ADR-011](https://github.com/hansschenker/rxjs-cse-plan#adr-011--completion-of-the-conceptual-foundations) |
 | What is our common reactive vocabulary? | [RxJS Vocabulary](https://github.com/hansschenker/rxjs-vocabulary) |
+| How do we functionally parameterize reactive behavior? | [Functional Parameterization Model](https://github.com/hansschenker/rxjs-fpm) |
 | How do we specify behavior? | [ROB-SN](https://github.com/hansschenker/rob-sn) |
 | How do we represent and retrieve operator knowledge? | [OPS](https://github.com/hansschenker/rxjs-ops) · [Semantic Topology](https://github.com/hansschenker/rxjs-semantic-topology) · [RAG](https://github.com/hansschenker/rxjs-rag) |
 | How do we express business intention? | [RIL](https://github.com/hansschenker/rxjs-ril) · [RIM](https://github.com/hansschenker/rxjs-rim) |
@@ -32,7 +33,7 @@ This hub is the central human-readable index for the CSE-related knowledge web, 
 
 ## Repository index
 
-Curated inventory: **39 repositories**, grouped by knowledge responsibility. The initial 37 were checked on 2026-12-11; rxjs-cf was added and its existence checked on 2026-12-12; rxjs-structured-output was added and its existence checked on 2026-12-13. This is not an exhaustive inventory of every personal GitHub repository, a dependency manifest, or a claim that each project is implemented and integrated.
+Curated inventory: **40 repositories**, grouped by knowledge responsibility. The initial 37 were checked on 2026-12-11; rxjs-cf was added and its existence checked on 2026-12-12; rxjs-structured-output was added and its existence checked on 2026-12-13; rxjs-fpm was added and its initial documentation committed on 2026-12-14. This is not an exhaustive inventory of every personal GitHub repository, a dependency manifest, or a claim that each project is implemented and integrated.
 
 ### 1. Foundations and research
 
@@ -49,6 +50,7 @@ Curated inventory: **39 repositories**, grouped by knowledge responsibility. The
 | Repository | Knowledge responsibility |
 | --- | --- |
 | [rxjs-vocabulary](https://github.com/hansschenker/rxjs-vocabulary) | Canonical vocabulary: Topology, Family, Strategy and Parameterization. |
+| [rxjs-fpm](https://github.com/hansschenker/rxjs-fpm) | Functional Parameterization Model: semantically named unary functions, currying, partial application and composition of RxJS configuration responsibilities. |
 | [rxjs-55-strategies](https://github.com/hansschenker/rxjs-55-strategies) | Reactive strategy families and their behavioral alternatives. |
 | [rxjs-topology-policy](https://github.com/hansschenker/rxjs-topology-policy) | Relationship between reactive topology and execution policies. |
 
@@ -152,6 +154,7 @@ Solid arrows indicate central navigation; dotted arrows illustrate conceptual re
 | rxjs-knowledge-web | Navigate knowledge at repository level |
 | rxjs-semantic-topology | Connect reactive semantic concepts |
 | rxjs-rag | Retrieve machine-readable knowledge |
+| rxjs-fpm | Compose semantic parameterizations for reactive behaviors |
 | rxjs-cse | Apply knowledge to construct workflows |
 | rxjs-dim | Represent observed reactive computation |
 
